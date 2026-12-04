@@ -1,3 +1,1 @@
-- Automatyczne aktualizacje – wtyczka sama pobiera i instaluje nowe wersje
-- Na dole panelu: przełącznik Aktualizuj automatycznie i przycisk Sprawdź teraz
-- Zakładka Green screen z nowymi kafelkami usuwania zielonej poświaty
+- Aktualizacja nigdy nie usuwa plików z folderu wtyczki – Twoje kopie zapasowe zostają
