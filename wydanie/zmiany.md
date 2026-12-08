@@ -1,2 +1,3 @@
-- Multicam z podlinkowanym osobnym nagraniem: o cięciu decyduje to nagranie, multicam jest cięty razem z nim
-- Po cięciu multicam i podlinkowane audio są z powrotem połączone
+- Podlinkowane nagranie dłuższe niż obraz nie ucina już początku następnego klipu
+- Po cięciu połączone obraz i dźwięk przesuwają się zawsze razem – dźwięk nie odjeżdża
+- Link Przeładuj teraz w napisie o aktualizacji na dole panelu
