@@ -1,3 +1,2 @@
-- Nowy wygląd Liquid glass – spokojne zielone szkło
-- Na dole panelu wybór wyglądu: Automatycznie / Liquid glass / Klasyczny
-- Automatycznie: przy dużym obciążeniu komputera wtyczka sama przechodzi na wygląd klasyczny i wraca do szkła, gdy jest spokojnie
+- Przełącznik wyglądu (Auto / Szkło / Klasyczny) na górnym pasku obok logo
+- Ciemniejsze tło w wyglądzie Liquid glass – okienka wyraźniej się odcinają
