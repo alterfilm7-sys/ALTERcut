@@ -1,3 +1,3 @@
-- Podlinkowane nagranie dłuższe niż obraz nie ucina już początku następnego klipu
-- Po cięciu połączone obraz i dźwięk przesuwają się zawsze razem – dźwięk nie odjeżdża
-- Link Przeładuj teraz w napisie o aktualizacji na dole panelu
+- Cięcie ciszy działa jak ripple delete na całym timeline: wszystkie klipy po prawej, na wszystkich ścieżkach, są dosuwane i zostają w synchronie
+- Muzyka i przebitki leżące w poprzek cięcia są w tym miejscu przecinane i dosuwane
+- Przed cięciem wtyczka prosi o odblokowanie zablokowanych ścieżek
