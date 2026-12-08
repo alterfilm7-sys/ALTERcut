@@ -1,1 +1,2 @@
-- Cięcie ciszy, napisy i Montaż AI działają na klipach multicam i zagnieżdżonych sekwencjach (dźwięk brany ze środka, zwykle z mikrofonu)
+- Multicam z podlinkowanym osobnym nagraniem: o cięciu decyduje to nagranie, multicam jest cięty razem z nim
+- Po cięciu multicam i podlinkowane audio są z powrotem połączone
