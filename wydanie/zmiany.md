@@ -1,1 +1,1 @@
-- Aktualizacja nigdy nie usuwa plików z folderu wtyczki – Twoje kopie zapasowe zostają
+- Cięcie ciszy, napisy i Montaż AI działają na klipach multicam i zagnieżdżonych sekwencjach (dźwięk brany ze środka, zwykle z mikrofonu)
