@@ -1,3 +1,3 @@
-- Cięcie ciszy działa jak ripple delete na całym timeline: wszystkie klipy po prawej, na wszystkich ścieżkach, są dosuwane i zostają w synchronie
-- Muzyka i przebitki leżące w poprzek cięcia są w tym miejscu przecinane i dosuwane
-- Przed cięciem wtyczka prosi o odblokowanie zablokowanych ścieżek
+- Nowy wygląd Liquid glass – spokojne zielone szkło
+- Na dole panelu wybór wyglądu: Automatycznie / Liquid glass / Klasyczny
+- Automatycznie: przy dużym obciążeniu komputera wtyczka sama przechodzi na wygląd klasyczny i wraca do szkła, gdy jest spokojnie
