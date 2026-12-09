@@ -1,2 +1,3 @@
-- Przełącznik wyglądu (Auto / Szkło / Klasyczny) na górnym pasku obok logo
-- Ciemniejsze tło w wyglądzie Liquid glass – okienka wyraźniej się odcinają
+- Skrót Ctrl+Spacja nie zasypia (lżejszy nasłuch, odnawianie, automatyczny restart)
+- Efekty audio działają na klipach audio (lepsze dopasowanie, podlinkowane audio)
+- Lista efektów audio ponawiana, gdy Premiere zwróci pustą
