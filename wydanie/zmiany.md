@@ -1,3 +1,1 @@
-- Skrót Ctrl+Spacja nie zasypia (lżejszy nasłuch, odnawianie, automatyczny restart)
-- Efekty audio działają na klipach audio (lepsze dopasowanie, podlinkowane audio)
-- Lista efektów audio ponawiana, gdy Premiere zwróci pustą
+- Audio: nowy wybór – ściszaj muzykę pod mową albo podgłaśniaj ją w przerwach (gdy muzyka jest już ściszona Gainem)
