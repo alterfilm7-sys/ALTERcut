@@ -1,1 +1,2 @@
-- Audio: nowy wybór – ściszaj muzykę pod mową albo podgłaśniaj ją w przerwach (gdy muzyka jest już ściszona Gainem)
+- Audio: suwaki zamiast kafelków + podgląd na żywo (zielone = tu muzyka reaguje), markery na timeline
+- Naprawione „trójkąty” i długie rampy głośności muzyki
