@@ -1,2 +1,1 @@
-- Audio: suwaki zamiast kafelków + podgląd na żywo (zielone = tu muzyka reaguje), markery na timeline
-- Naprawione „trójkąty” i długie rampy głośności muzyki
+- Nowe: koło zasobów (Shift+B) – Audio / VFX / Ostatnio używane, wybór myszką lub 1–8, podgląd, wstawianie na wolną ścieżkę bez nachodzenia na inne klipy
