@@ -1,1 +1,1 @@
-- Nowa zakładka „Skróty”: wyszukiwarka efektów i koło zasobów w jednym miejscu
+- Cięcie: analiza + suwaki z podglądem na żywo (próg ciszy, najkrótsza przerwa), markery cięć na timeline; stary tryb jako „Klasyczne”
