@@ -1,1 +1,1 @@
-- Koło zasobów na środku ekranu: bez okna, półprzezroczyste, z odsłuchem i miniaturami
+- Naprawione pobieranie VFX (EPERM): biblioteka domyślnie poza Dokumentami
