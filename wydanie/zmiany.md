@@ -1,1 +1,1 @@
-- Koło zasobów: SFX wbudowane we wtyczkę, VFX z Dysku Google (pobierane przy pierwszym użyciu albo wszystkie naraz)
+- Koło zasobów na środku ekranu: bez okna, półprzezroczyste, z odsłuchem i miniaturami
