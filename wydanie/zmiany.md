@@ -1,5 +1,3 @@
-- Cięcie: podgląd jak timeline w Premiere – klipy, waveform, timecode; niebieskie pole = mowa
-- Płynny playhead (Cięcie i Audio)
-- Próg ciszy dopasowany do głosu w okolicy (można wyłączyć)
-- Podpowiedzi przy suwakach i ostrzeżenia o ryzykownych cięciach
-- Klik w ciszę na podglądzie: wytnij / zostaw
+- Cięcie: waveform z wyraźnym kontrastem (szum nisko, głos wysoko), także w nagraniach z terenu
+- Kółko = przybliż/oddal, Shift+kółko = przewijanie, Ctrl+kółko = wysokość waveformu
+- Próg dopasowany do głosu nie schodzi w szum tła (wiatr, ulica)
