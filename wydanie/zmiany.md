@@ -1,1 +1,1 @@
-- Ctrl+Spacja: zaznaczony klip = efekty, nic nie zaznaczone = koło zasobów
+- Koło zasobów: SFX wbudowane we wtyczkę, VFX z Dysku Google (pobierane przy pierwszym użyciu albo wszystkie naraz)
