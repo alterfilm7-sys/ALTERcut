@@ -1,1 +1,5 @@
-- Cięcie: analiza + suwaki z podglądem na żywo (próg ciszy, najkrótsza przerwa), markery cięć na timeline; stary tryb jako „Klasyczne”
+- Cięcie: podgląd jak timeline w Premiere – klipy, waveform, timecode; niebieskie pole = mowa
+- Płynny playhead (Cięcie i Audio)
+- Próg ciszy dopasowany do głosu w okolicy (można wyłączyć)
+- Podpowiedzi przy suwakach i ostrzeżenia o ryzykownych cięciach
+- Klik w ciszę na podglądzie: wytnij / zostaw
