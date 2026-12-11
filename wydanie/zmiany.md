@@ -1,1 +1,1 @@
-- Nowe: koło zasobów (Shift+B) – Audio / VFX / Ostatnio używane, wybór myszką lub 1–8, podgląd, wstawianie na wolną ścieżkę bez nachodzenia na inne klipy
+- Ctrl+Spacja: zaznaczony klip = efekty, nic nie zaznaczone = koło zasobów
