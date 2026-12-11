@@ -1,1 +1,1 @@
-- Naprawione pobieranie VFX (EPERM): biblioteka domyślnie poza Dokumentami
+- Nowa zakładka „Skróty”: wyszukiwarka efektów i koło zasobów w jednym miejscu
